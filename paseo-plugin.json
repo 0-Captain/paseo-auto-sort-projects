@@ -1,0 +1,20 @@
+{
+  "id": "auto-sort-projects",
+  "name": "Auto-sort projects",
+  "description": "The default workspace list, with projects and workspaces sorted by when you last used them.",
+  "media": [
+    "assets/screenshot-en.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.22.4"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "项目自动排序",
+      "description": "和默认工作区列表一样，项目和工作区按你最近使用的时间自动排序。",
+      "media": [
+        "assets/screenshot-zh-CN.png"
+      ]
+    }
+  }
+}

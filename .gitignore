@@ -1,0 +1,3 @@
+node_modules/
+# Resolved through a private mirror; the plugin has no runtime dependencies.
+package-lock.json
